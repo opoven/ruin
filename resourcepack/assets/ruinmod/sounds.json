@@ -1,0 +1,3 @@
+{
+  "_comment": "Template only. Add your own .ogg files under assets/ruinmod/sounds/ and uncomment/adjust the entries below, then point the matching keys in config.yml (e.g. sounds.chainbind_activate) at 'ruinmod:chainbind_activate' etc. This file is safe to leave as-is (empty object) if you're happy with the vanilla sounds config.yml uses by default."
+}

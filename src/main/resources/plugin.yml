@@ -1,0 +1,15 @@
+name: RuinPlugin
+version: '1.0.0'
+main: net.ruinmod.plugin.RuinPlugin
+api-version: '1.21'
+author: You
+description: Ruin - a custom greatblade mace with Chainbind, Wrath auto-crit, and an offhand dash.
+commands:
+  ruin:
+    description: Gives the Ruin greatblade to a player.
+    usage: /ruin [player]
+    permission: ruinmod.give
+permissions:
+  ruinmod.give:
+    description: Allows giving the Ruin item.
+    default: op

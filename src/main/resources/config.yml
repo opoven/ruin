@@ -1,0 +1,44 @@
+# Ruin plugin configuration.
+# Every sound key below defaults to a vanilla sound so the plugin works with no
+# resource pack. Point any of them at a custom "ruinmod:xxx" key once you ship
+# the bundled resourcepack/ (or your own) to get fully custom audio.
+
+sounds:
+  normal_hit: minecraft:item.mace.smash_air
+  chainbind_progress: minecraft:block.chain.hit
+  chainbind_activate: minecraft:entity.wither.break_block
+  chainbind_stun: minecraft:block.beacon.activate
+  chainbind_end: minecraft:block.beacon.deactivate
+  wrath_combo_charge: minecraft:ui.button.click
+  wrath_combo_complete: minecraft:item.trident.return
+  wrath_activate: minecraft:entity.evoker.cast_spell
+  wrath_hit: minecraft:entity.player.attack.crit
+  dash_activate: minecraft:entity.enderman.teleport
+  invisibility_activate: minecraft:entity.wither.ambient
+  cooldown_ready: minecraft:block.note_block.pling
+
+# Gameplay tuning. Ticks: 20 = 1 second.
+balance:
+  attack-damage: 9.0          # final tooltip damage (base 1.0 + this modifier)
+  attack-speed-final: 1.6     # matches Netherite Sword exactly - do not change unless you want a different feel
+
+  chainbind:
+    hits-required: 4
+    stun-duration-ticks: 60         # 3s
+    hit-timeout-ticks: 60           # window to land the next smash before the combo resets
+    smash-fall-distance-required: 0.6
+
+  wrath:
+    hits-required: 3
+    duration-ticks: 200              # 10s
+    hit-timeout-ticks: 50            # window to land the next normal hit before the combo resets
+    bonus-damage-multiplier: 1.5     # treated as a forced critical (x1.5 vanilla crit)
+    blindness-duration-ticks: 60     # 3s
+
+  dash:
+    strength: 1.8
+    cooldown-ticks: 200               # 10s
+    invisibility-duration-ticks: 80   # 4s
+
+item:
+  custom-model-data: 20260816
